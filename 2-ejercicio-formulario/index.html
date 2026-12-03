@@ -27,6 +27,10 @@
             font-weight: bold;
         }
 
+        .entradas {
+            margin-bottom: 15px;
+        }
+
         input {
             width: 60px;
             padding: 8px;
@@ -54,36 +58,40 @@
 
     <div class="concierto">
 
-        <h1>🎵 Concierto </h1>
+        <h1>Entradas de concierto</h1>
+        <p>Indica cuántas entradas quieres de cada zona. Deja en 0 las que no quieras.</p>
 
-        <p class="precio">
-            Precio de la entrada: 25 <span>€</span>
-        </p>
+        <form id="formulario-entradas">
+            <div class="entradas">
+                <label for="entradas-platea">
+                    Platea <span class="precio">100 €</span>
+                </label>
+                <input id="entradas-platea" type="number" min="0" step="1" value="0" required>
+            </div>
 
-        <label>
-            Número de entradas:
-            <input id="numero-entradas" type="number" min="1" placeholder="Ej: 1">
-        </label>
+            <div class="entradas">
+                <label for="entradas-anfiteatro">
+                    Anfiteatro <span class="precio">25 €</span>
+                </label>
+                <input id="entradas-anfiteatro" type="number" min="0" step="1" value="0" required>
+            </div>
 
-        <br>
+            <button type="submit">Calcular</button>
+        </form>
 
-        <button id="calcular">
-            Calcular
-        </button>
-
-        <div class="total">
-            Total: <span id="precio-total">--</span> <span>€</span>
+        <div class="total" aria-live="polite">
+            Total: <span id="precio-total">--</span> €
         </div>
 
     </div>
 
-
     <script>
+        let precioPlatea = 100;
+        let precioAnfiteatro = 25;
 
-        const precioEntrada = 25;
-
-        // Tu código aquí
-
+        // Al enviar el formulario, evita que se recargue la página.
+        // Lee las dos cantidades, calcula el total y muéstralo en la página.
+        // Comprueba que 2 entradas de platea y 3 de anfiteatro dan 275 €.
     </script>
 
 </body>

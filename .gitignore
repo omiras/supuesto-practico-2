@@ -1,0 +1,11 @@
+# Configuración local del editor
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Copias temporales del editor
+*.swp
+*~
