@@ -4,6 +4,8 @@
 
 El Festival Horizonte abre su web esta semana. El equipo necesita completar el perfil de un artista, el calculador de entradas y un minijuego para el público. Los tres ejercicios son independientes.
 
+🎬 [Vídeo con las funcionalidades esperadas](https://1drv.ms/v/c/76bcaa32df636442/IQAK_nTE6_uQRL0gZZmIPggSAU_7sZq793iNmk2EwLIYVEo?e=Z89nK2)
+
 ## Uso de herramientas de inteligencia artificial
 
 Puedes usar IA como apoyo para aclarar dudas puntuales, consultar documentación, entender código existente y obtener pistas o ejemplos pequeños. La solución completa y las partes sustanciales de cada ejercicio deben ser de elaboración propia.
@@ -68,8 +70,6 @@ Recarga para comprobar la posición inicial. Recoge dos estrellas y comprueba qu
 - [Controles con teclado en el juego del tutorial](https://phaser.io/tutorials/making-your-first-phaser-3-game/part7)
 - [API de teclado de Phaser 3](https://docs.phaser.io/api-documentation/3.88.2/class/input-keyboard-keyboardplugin)
 - [Marcador y recogida de estrellas en el juego del tutorial](https://phaser.io/tutorials/making-your-first-phaser-3-game/part9)
-
-🎬 [Vídeo con las funcionalidades esperadas](https://1drv.ms/f/c/76bcaa32df636442/IgBV9JVHyze3T7rt84N8S8huAY-kq9fS4eZQRjAs6k-8zmM?e=0n1RLG)
 
 ## Motivación
 
