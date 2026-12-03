@@ -53,15 +53,15 @@ Abre [el juego de Phaser](3-ejercicio-phaser/index.html) con Live Server. Usa la
 
 Los requisitos 1 a 4 se pueden resolver cambiando una línea por apartado.
 
-1. Aumenta claramente el tamaño del texto del marcador «Score».
+1. Prueba a poner el texto del marcador «Score» al doble de su tamaño actual.
 2. Cambia el color del marcador por uno visible distinto del negro.
 3. Haz que cada estrella recogida sume un solo punto.
 4. Haz que el personaje aparezca en la mitad derecha de la pantalla al iniciar la partida.
-5. Consulta la documentación de Phaser 3 y añade movimiento hacia la izquierda con **A** y hacia la derecha con **D**. Conserva los controles con flechas.
+5. **Apartado especialmente difícil.** Haz una copia de seguridad de tu código antes de empezar este apartado. Consulta la documentación de Phaser 3 y añade movimiento hacia la izquierda con **A** y hacia la derecha con **D**. Conserva los controles con flechas.
 
 Recarga para comprobar la posición inicial. Recoge dos estrellas y comprueba que el marcador pasa de 0 a 1 y luego a 2. Prueba los dos juegos de teclas.
 
-[Ejemplo original en Phaser Labs](https://labs.phaser.io/edit.html?src=src/games/firstgame/part9.js&v=3.55.2) · [Vídeo con las funcionalidades esperadas](https://oscarm.tinytake.com/msc/NjQwMTA0MF8xODgwNjE5Nw)
+[Ejemplo original en Phaser Labs](https://labs.phaser.io/edit.html?src=src/games/firstgame/part9.js&v=3.55.2)
 
 ### Documentación de Phaser 3
 

@@ -28,7 +28,7 @@ Cada requisito del enunciado tiene su propia fila. El tamaño y el color del mar
 
 | Apartado | Máximo | Puntuación completa | Puntuación parcial |
 | --- | ---: | --- | --- |
-| 1. Tamaño del marcador | 0,25 | El texto se ve claramente más grande y sigue siendo legible. | 0,125 si aumenta apenas o parte del texto queda cortado. |
+| 1. Tamaño del marcador | 0,25 | El texto es más grande que al inicio y sigue siendo legible. | 0,125 si aumenta de tamaño pero parte del texto queda cortada. |
 | 2. Color del marcador | 0,25 | Usa un color distinto del negro y el texto se distingue del fondo. | 0,125 si el color cambia pero el contraste dificulta leerlo. |
 | 3. Puntos por estrella | 0,50 | Cada estrella suma exactamente 1 y el marcador refleja el acumulado. | 0,25 si la variable suma 1 pero el marcador no refleja el valor correcto. |
 | 4. Posición inicial | 0,50 | El personaje aparece dentro de la mitad derecha de la pantalla. | 0,25 si cambia la posición horizontal pero el personaje queda en el centro, a la izquierda o fuera de pantalla. |
