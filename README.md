@@ -69,6 +69,8 @@ Recarga para comprobar la posición inicial. Recoge dos estrellas y comprueba qu
 - [API de teclado de Phaser 3](https://docs.phaser.io/api-documentation/3.88.2/class/input-keyboard-keyboardplugin)
 - [Marcador y recogida de estrellas en el juego del tutorial](https://phaser.io/tutorials/making-your-first-phaser-3-game/part9)
 
+🎬 [Vídeo con las funcionalidades esperadas](https://1drv.ms/f/c/76bcaa32df636442/IgBV9JVHyze3T7rt84N8S8huAY-kq9fS4eZQRjAs6k-8zmM?e=0n1RLG)
+
 ## Motivación
 
 En vuestro desarrollo profesional os vaís a tener que entender y trabajar con herramientas con poco margen de tiempo. Es necesario coger soltura en detectar estructura de datos conocidos, nombres de funciones y variables sugerentes; o saber explorar la documentación de una biblioteca para poder llevar a cabo el trabajo.
